@@ -11,8 +11,8 @@ taxon id	taxon name	descriptor id	descriptor name	descriptor definition	method i
 
 Line three of the samara grin scrape would map to something like:
 
-Column	| Content	| Required? | Cardinality	 | Example 
---- | --- | --- | --- | ---
+Column	| Content	| Required? | Cardinality | Value 
+--- | --- | --- | --- | --- 
 1 | DB | required | 1 | GRIN (static)
 2 | DB Object ID | required | 1 | 1140225
 3 | DB Object Symbol | required | 1 | PAMPA
