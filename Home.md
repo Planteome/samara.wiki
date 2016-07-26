@@ -20,13 +20,13 @@ Column	| Content	| Required? | Cardinality	 | Example
 5 | GO ID | required | 1 | TO:0000598
 6 | DB:Reference (```|```DB:Reference)	| required | 1 or greater | ```doi:10.1007/s001220051603|10.2135/cropsci1995.0011183x003500040042x``` from ```D.Z. Skinner. 1999. Non random chloroplast DNA hypervariability in Medicago sativa. Theor Appl Genet Theoretical and applied genetics; international journal of b.|D.H. Basigalup, D.K. Barnes, and R.E. Stucker. 1995. Development of a Core Collection for Perennial Medicago Plant Introductions. Crop Sci 35:1163-1168.``` using crossref
 7 | Evidence Code | required | 1 | EXP (static)
-8 | With (or) From | optional | 0 or greater | GO:0000346
-9 | Aspect | required | 1 | F
-10 | DB Object Name | optional | 0 or 1	 | Toll-like receptor 4
-11 | DB Object Synonym (```|```Synonym) | optional | 0 or greater | ```hToll|Tollbooth```
-12 | DB Object Type | required | 1 | protein
-13 | Taxon(```|```taxon) | required | 1 or 2 | taxon:9606
-14 | Date | required | 1 | 20090118
-15 | Assigned By | required | 1 | SGD
-16 | Annotation Extension | optional | 0 or greater | part_of(CL:0000576)
-17 | Gene Product Form ID | optional | 0 or 1 | UniProtKB:P12345-2
+8 | With (or) From | optional | 0 or greater | from_country(Argentina)
+9 | Aspect | required | 1 | T (static)
+10 | DB Object Name | optional | 0 or 1	 | PAMPA
+11 | DB Object Synonym (```|```Synonym) | optional | 0 or greater | ```PI 162787```
+12 | DB Object Type | required | 1 | germplasm
+13 | Taxon(```|```taxon) | required | 1 or 2 | NCBITaxon:3879
+14 | Date | required | 1 | 20160706 (date of accession? or date of record generation?)
+15 | Assigned By | required | 1 | austinmeyer (assigned in accession or record creation?)
+16 | Annotation Extension | optional | 0 or greater | has_phenotype_score(29.4)
+17 | Gene Product Form ID | optional | 0 or 1 | ??
