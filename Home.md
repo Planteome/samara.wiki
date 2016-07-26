@@ -9,7 +9,7 @@ taxon id	taxon name	descriptor id	descriptor name	descriptor definition	method i
 300359	Medicago sativa L. subsp. sativa	68102	Core subset (CORE)	Crude protein in the leaf.	490600	ALFALFA.1989.BARNES	29.4	1140225	PI 162787	'PAMPA'
 ```
 
-
+Line three of the samara grin scrape would map to something like:
 
 Column	| Content	| Required? | Cardinality	 | Example 
 --- | --- | --- | --- | ---
