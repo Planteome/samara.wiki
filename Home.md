@@ -1,6 +1,6 @@
 Welcome to the samara wiki!
 
-##Mapping from samara grin scrape to [GAF2](http://geneontology.org/page/go-annotation-file-format-20)
+## Mapping from samara grin scrape to [GAF2](http://geneontology.org/page/go-annotation-file-format-20)
 
 Samara grin scrape first three lines (from https://github.com/jhpoelen/samara/releases/download/v0.1.2/grin-16k.tsv.gz):
 ```
